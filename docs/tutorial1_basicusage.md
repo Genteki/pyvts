@@ -44,7 +44,7 @@ After all, use `vts.close()` to disconnect from VTS and add `main` function to `
 
 ```python
     if __name__ == "__main__":
-        async.run(main())
+        asyncio.run(main())
 ```
 
 After sucessfully connected, you will see in VTubeStudio settings
